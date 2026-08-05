@@ -23,3 +23,10 @@ Files:
 Source: curated notes (not a direct doc extract) — summarized from
 Solidity storage layout conventions
 Created 2026-08-02
+
+## Simple Marketplace Pattern
+Source: curated notes (not an official standard - no OpenZeppelin or
+Solidity-docs marketplace exists). Combines common listing/buy/cancel
+mechanics observed across community marketplace implementations,
+written as clean original reference code.
+Created 2026-08-05
